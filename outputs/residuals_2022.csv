@@ -1,0 +1,132 @@
+name,conference,wins,losses,nil_spend,games,sor_wins,expected_top25_wins,vs_line
+Tulane,American Conference,12,2,11293619,14,0.727,11.273,6.013
+Georgia,Southeastern Conference,15,0,69069745,15,4.836,10.164,5.75
+Troy,Sun Belt Conference,12,2,8719986,14,-0.307,12.307,5.602
+TCU,Big 12 Conference,13,2,62343631,15,3.244,9.756,4.405
+Kansas St,Big 12 Conference,10,4,27024451,14,0.81,9.19,3.989
+Tennessee,Southeastern Conference,11,2,49565802,13,2.017,8.983,3.732
+Michigan,Big Ten Conference,13,1,67697276,14,2.474,10.526,3.436
+Oregon St,Pac-12 Conference,10,3,26161742,13,0.148,9.852,3.405
+James Madison,Sun Belt Conference,8,3,11387346,11,-1.919,9.919,3.346
+South Alabama,Sun Belt Conference,10,3,12659498,13,-1.786,11.786,3.224
+Ohio,Mid-American Conference,10,4,10291675,14,-2.418,12.418,3.092
+UTSA,Conference USA,11,3,16731564,14,-1.323,12.323,3.014
+Mississippi St,Southeastern Conference,9,4,32951736,13,0.035,8.965,2.735
+Penn State,Big Ten Conference,11,2,57959743,13,1.36,9.64,2.697
+Oregon,Pac-12 Conference,10,3,42911990,13,0.517,9.483,2.58
+Washington,Pac-12 Conference,11,2,49465172,13,0.798,10.202,2.517
+Alabama,Southeastern Conference,11,2,79785470,13,1.934,9.066,2.499
+Ohio State,Big Ten Conference,11,2,72409506,13,1.683,9.317,2.483
+Fresno St,Mountain West Conference,10,4,16612261,14,-2.026,12.026,2.328
+Marshall,Sun Belt Conference,9,4,14571545,13,-2.465,11.465,2.205
+Western KY,Conference USA,9,5,8950238,14,-3.659,12.659,2.188
+Coastal Car,Sun Belt Conference,9,4,14705181,13,-2.509,11.509,2.139
+E Michigan,Mid-American Conference,9,4,10855585,13,-3.266,12.266,2.115
+Utah,Pac-12 Conference,10,4,40457816,14,-0.2,10.2,2.005
+LSU,Southeastern Conference,10,4,56436394,14,0.551,9.449,1.952
+Boise St,Mountain West Conference,10,4,17141911,14,-2.337,12.337,1.941
+Texas Tech,Big 12 Conference,8,5,30110723,13,-1.042,9.042,1.876
+Clemson,Atlantic Coast Conference,11,3,57763086,14,0.375,10.625,1.72
+Toledo,Mid-American Conference,9,5,11279056,14,-3.613,12.613,1.676
+USC,Pac-12 Conference,11,3,69117490,14,0.667,10.333,1.578
+Cincinnati,American Conference,9,4,25124360,13,-1.825,10.825,1.53
+East Carolina,American Conference,8,5,16016102,13,-3.049,11.049,1.393
+MTSU,Conference USA,8,5,11325803,13,-3.959,11.959,1.32
+San José St,Mountain West Conference,7,5,10662506,12,-4.107,11.107,1.317
+Houston,American Conference,8,5,20806183,13,-2.641,10.641,1.17
+Southern Miss,Sun Belt Conference,7,6,9148507,13,-4.634,11.634,1.16
+Kent State,Mid-American Conference,5,7,9032538,12,-4.777,9.777,1.048
+South Carolina,Southeastern Conference,8,5,42855531,13,-1.145,9.145,0.92
+NC State,Atlantic Coast Conference,8,5,31237723,13,-1.91,9.91,0.919
+UL Monroe,Sun Belt Conference,4,8,6545485,12,-5.7,9.7,0.902
+Purdue,Big Ten Conference,8,6,31441226,14,-1.922,9.922,0.891
+Maryland,Big Ten Conference,8,5,33999400,13,-1.755,9.755,0.87
+Louisville,Atlantic Coast Conference,8,5,33215961,13,-1.858,9.858,0.823
+Minnesota,Big Ten Conference,9,4,40312012,13,-1.403,10.403,0.811
+Wake Forest,Atlantic Coast Conference,8,5,32322751,13,-1.967,9.967,0.779
+App State,Sun Belt Conference,6,6,10434931,12,-4.705,10.705,0.771
+Washington St,Pac-12 Conference,7,6,24817654,13,-2.681,9.681,0.704
+Iowa,Big Ten Conference,8,5,45372393,13,-1.229,9.229,0.699
+Florida St,Atlantic Coast Conference,10,3,76501138,13,-0.0,10.0,0.666
+Buffalo,Mid-American Conference,7,6,10170639,13,-4.893,11.893,0.645
+UCF,American Conference,9,5,30098692,14,-2.289,11.289,0.63
+UCLA,Pac-12 Conference,9,4,44181568,13,-1.406,10.406,0.586
+Oklahoma St,Big 12 Conference,7,6,31583888,13,-2.275,9.275,0.527
+Texas,Big 12 Conference,8,5,58732174,13,-0.796,8.796,0.509
+Pitt,Atlantic Coast Conference,9,4,44691913,13,-1.551,10.551,0.414
+Wyoming,Mountain West Conference,7,6,14235241,13,-4.357,11.357,0.369
+Syracuse,Atlantic Coast Conference,7,6,26793837,13,-2.85,9.85,0.35
+Illinois,Big Ten Conference,8,5,35167388,13,-2.22,10.22,0.323
+Bowling Green,Mid-American Conference,6,7,9795624,13,-5.443,11.443,0.186
+Kansas,Big 12 Conference,6,7,28183466,13,-2.893,8.893,0.185
+Ball State,Mid-American Conference,5,7,8701842,12,-5.735,10.735,0.18
+West Virginia,Big 12 Conference,5,7,23920364,12,-3.303,8.303,0.171
+Memphis,American Conference,7,6,20020832,13,-3.815,10.815,0.089
+Duke,Atlantic Coast Conference,9,4,39371987,13,-2.194,11.194,0.077
+Kentucky,Southeastern Conference,7,6,41178801,13,-2.095,9.095,0.067
+New Mexico St,FBS Independents,7,6,14168723,13,-4.747,11.747,-0.009
+UAB,Conference USA,7,6,15268693,13,-4.607,11.607,-0.049
+Notre Dame,FBS Independents,9,4,71923043,13,-0.87,9.87,-0.054
+Liberty,FBS Independents,8,5,22944047,13,-3.646,11.646,-0.072
+North Carolina,Atlantic Coast Conference,9,5,44472525,14,-2.054,11.054,-0.078
+BYU,FBS Independents,8,5,35308693,13,-2.682,10.682,-0.148
+W Michigan,Mid-American Conference,5,7,8586592,12,-6.106,11.106,-0.159
+Miami OH,Mid-American Conference,6,7,9527038,13,-5.857,11.857,-0.161
+GA Southern,Sun Belt Conference,6,7,10574849,13,-5.648,11.648,-0.204
+UTEP,Conference USA,5,7,9709267,12,-5.915,10.915,-0.265
+Utah State,Mountain West Conference,6,7,15320376,13,-4.852,10.852,-0.302
+Ole Miss,Southeastern Conference,8,5,56298904,13,-1.733,9.733,-0.326
+San Diego St,Mountain West Conference,7,6,20142242,13,-4.288,11.288,-0.399
+SMU,American Conference,7,6,30108796,13,-3.369,10.369,-0.451
+Tulsa,American Conference,5,7,15264861,12,-5.033,10.033,-0.475
+Louisiana,Sun Belt Conference,6,7,12908059,13,-5.441,11.441,-0.478
+Missouri,Southeastern Conference,6,7,36326858,13,-3.035,9.035,-0.57
+Florida,Southeastern Conference,6,7,46103763,13,-2.502,8.502,-0.612
+North Texas,Conference USA,7,7,14515382,14,-5.294,12.294,-0.614
+Vanderbilt,Southeastern Conference,5,7,37029861,12,-3.067,8.067,-0.648
+Georgia St,Sun Belt Conference,4,8,9227883,12,-6.427,10.427,-0.654
+Arkansas,Southeastern Conference,7,6,53940683,13,-2.514,9.514,-1.004
+UConn,FBS Independents,6,7,18931134,13,-5.09,11.09,-1.052
+Georgia Tech,Atlantic Coast Conference,5,7,36173184,12,-3.598,8.598,-1.123
+Iowa State,Big 12 Conference,4,8,27730152,12,-4.243,8.243,-1.126
+FAU,Conference USA,5,7,14514971,12,-5.874,10.874,-1.194
+C Michigan,Mid-American Conference,4,8,10996154,12,-6.547,10.547,-1.197
+Arizona,Pac-12 Conference,5,7,37573337,12,-3.682,8.682,-1.299
+Arkansas St,Sun Belt Conference,3,9,8952854,12,-7.159,10.159,-1.313
+Michigan St,Big Ten Conference,5,7,49428661,12,-3.116,8.116,-1.395
+Wisconsin,Big Ten Conference,7,6,53898310,13,-2.925,9.925,-1.413
+Baylor,Big 12 Conference,6,7,47861263,13,-3.222,9.222,-1.423
+UNLV,Mountain West Conference,5,7,17669012,12,-5.644,10.644,-1.44
+Texas St,Sun Belt Conference,4,8,13005512,12,-6.593,10.593,-1.649
+N Illinois,Mid-American Conference,3,9,7344679,12,-8.004,11.004,-1.68
+Rice,Conference USA,5,8,14794763,13,-6.356,11.356,-1.723
+Indiana,Big Ten Conference,4,8,33934187,12,-4.498,8.498,-1.869
+Oklahoma,Big 12 Conference,6,7,61996923,13,-3.101,9.101,-1.927
+Louisiana Tech,Conference USA,3,9,10897898,12,-7.373,10.373,-2.001
+Auburn,Southeastern Conference,5,7,71635159,12,-2.853,7.853,-2.027
+Virginia,Atlantic Coast Conference,3,7,29729988,10,-4.982,7.982,-2.033
+Charlotte,Conference USA,3,9,10862828,12,-7.712,10.712,-2.332
+Texas A&M,Southeastern Conference,5,7,53994536,12,-3.88,8.88,-2.372
+Akron,Mid-American Conference,2,10,7943901,12,-8.522,10.522,-2.387
+FIU,Conference USA,4,8,13614332,12,-7.25,11.25,-2.416
+Stanford,Pac-12 Conference,3,9,32984444,12,-5.205,8.205,-2.507
+California,Pac-12 Conference,4,8,37967280,12,-4.957,8.957,-2.599
+Old Dominion,Sun Belt Conference,3,9,13745844,12,-7.608,10.608,-2.797
+Rutgers,Big Ten Conference,4,8,49812329,12,-4.619,8.619,-2.916
+New Mexico,Mountain West Conference,2,10,10988147,12,-8.53,10.53,-3.179
+Boston College,Atlantic Coast Conference,3,9,33262419,12,-6.015,9.015,-3.337
+Nebraska,Big Ten Conference,4,8,48692016,12,-5.194,9.194,-3.436
+Nevada,Mountain West Conference,2,10,13222437,12,-8.424,10.424,-3.519
+Hawai'i,Mountain West Conference,3,10,13905794,13,-8.359,11.359,-3.576
+Temple,American Conference,3,9,24903896,12,-7.154,10.154,-3.777
+Arizona St,Pac-12 Conference,3,9,43280984,12,-6.031,9.031,-3.989
+Virginia Tech,Atlantic Coast Conference,3,8,38543671,11,-6.312,9.312,-3.99
+Colorado St,Mountain West Conference,3,9,29774400,12,-6.981,9.981,-4.036
+Miami,Atlantic Coast Conference,5,7,74178024,12,-4.825,9.825,-4.083
+Colorado,Pac-12 Conference,1,11,34988625,12,-6.825,7.825,-4.27
+UMass,FBS Independents,1,11,11223570,12,-9.706,10.706,-4.406
+South Florida,American Conference,1,11,22071378,12,-8.483,9.483,-4.815
+Northwestern,Big Ten Conference,1,11,38424149,12,-7.211,8.211,-4.882
+Air Force,Mountain West Conference,10,3,,13,-1.993,11.993,
+Army,FBS Independents,6,6,,12,-4.59,10.59,
+Navy,American Conference,4,8,,12,-5.627,9.627,
